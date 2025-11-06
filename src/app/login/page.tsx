@@ -29,7 +29,7 @@ export default function LoginPage(){
         </div>
         {err && <p className="text-sm text-rose-600">{err}</p>}
         <button className="w-full bg-teal-700 text-white py-2 rounded-lg hover:opacity-90">Sign in</button>
-        <p className="sub text-center">Demo: admin / password123</p>
+
       </form>
     </div>
   );
